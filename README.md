@@ -1,7 +1,7 @@
 # Mateusz Piernikarczyk (`@Piernikon`)
 
 **Digital Products, Process Automation & AI Workflows · EdTech · Hardware Maker**  
-Gdansk, Poland · [LinkedIn](https://www.linkedin.com/in/mateuszpiernikarczyk) · [Claude Code Videos (YouTube)](https://www.youtube.com/watch?v=6Mkc_UGP-bM&list=PL69H_u2EM-Uu-LPHgvz4Re2is8cLiKHZ4)
+Gdansk, Poland · [LinkedIn](https://www.linkedin.com/in/mateuszpiernikarczyk) · [Claude Videos (YouTube)](https://www.youtube.com/watch?v=Z6Ka7sVVfgc&list=PL69H_u2EM-Uu-LPHgvz4Re2is8cLiKHZ4&index=2)
 
 ---
 
@@ -24,15 +24,15 @@ I design business processes, digital products, and educational platforms. Workin
 
 ### Obszary specjalizacji / Core Domains
 
-- **AI Agent Orchestration & Process Governance:** Orkiestracja wieloagentowa (Claude Code, OpenAI Codex, OpenRouter, Antigravity, Hermes), deterministyczne bramki jakości (pre-commit / GitHub Actions), architektura pojedynczego pisarza (*single-writer pattern*), higiena danych i lokalne przetwarzanie danych wrażliwych.
-- **Digital Product, EdTech & Operations:** Zarządzanie ekosystemem webowym i LMS (Astro, Cloudflare, WordPress/WooCommerce, Kajabi), automatyzacja przepływów CRM/sprzedaży/obsługi (Zapier, Google Apps Script, REST API, webhooki, Pipedrive, GetResponse), analityka techniczna (GA4, GTM, UTM).
+- **AI Agent Orchestration & Process Governance:** Orkiestracja wieloagentowa (Claude Code, OpenAI Codex, OpenRouter, Antigravity, Hermes), deterministyczne bramki jakości (pre-commit / GitHub Actions), architektura pojedynczego pisarza (*single-writer pattern*), bezpieczeństwo danych w AI.
+- **Digital Product, EdTech & Operations:** Zarządzanie ekosystemem webowym i LMS (Astro, Cloudflare, WordPress/WooCommerce, Kajabi), automatyzacja przepływów CRM/sprzedaży/obsługi (Zapier, Google Apps Script, REST API, webhooki, Pipedrive, GetResponse), wewnętrzne narzędzia raportowe (kokpit marketing/CRM i system ankiet).
 - **Hardware & Maker Workshop:** Projekty użytkowe z mikrokontrolerów ESP32 (e-paper, czujniki środowiskowe), modelowanie parametryczne 3D CAD wspierane AI oraz druk 3D (PETG / TPU).
 
 ---
 
 ### Materiały wideo / Video Guides (PL)
 
-- [**Filmy o Claude Code w praktyce (YouTube infoShare Academy)**](https://www.youtube.com/watch?v=6Mkc_UGP-bM&list=PL69H_u2EM-Uu-LPHgvz4Re2is8cLiKHZ4)
+- [**Claude Desktop #1 - Kompletny przewodnik po ekosystemie Claude (YouTube infoShare Academy)**](https://www.youtube.com/watch?v=Z6Ka7sVVfgc&list=PL69H_u2EM-Uu-LPHgvz4Re2is8cLiKHZ4&index=2)
 
 ---
 
