@@ -55,5 +55,5 @@ I design and ship digital products, process automation, and AI agent workflows. 
 Rozwiązania open-source opieram na projektach społeczności:
 - **[Andrej Karpathy](https://github.com/karpathy)** - za koncepcję *LLM Wiki*.
 - **[Luke Marzen (`lmarzen/esp32-weather-epd`)](https://github.com/lmarzen/esp32-weather-epd)** oraz **[`lumixen/esp32-weather-epd`](https://github.com/lumixen/esp32-weather-epd)** - za fundament oprogramowania dla wyświetlaczy e-paper 7.5" i integrację z Open-Meteo (licencja GPLv3).
-- **[`gumyr/build123d`](https://github.com/gumyr/build123d)** oraz autorzy projektów obudów na Printables (**FrAllard**, **boriss3D**) - za fundamenty parametrycznego CAD i inspiracje konstrukcyjne dla stacji pogodowej.
+- **[`build123d/build123d`](https://github.com/build123d/build123d)** oraz autorzy projektów obudów na Printables (**FrAllard**, **boriss3D**) - za fundamenty parametrycznego CAD i inspiracje konstrukcyjne dla stacji pogodowej.
 - **[Anthropic (`anthropics`)](https://github.com/anthropics)** & **[Nous Research (`NousResearch/hermes-agent`)](https://github.com/NousResearch/hermes-agent)** - za wzorce bezpieczeństwa agentów i strukturę skilli (`SKILL.md`).
